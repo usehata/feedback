@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or feedback
+    url: https://github.com/usehata/feedback/discussions
+    about: Ask how something works, or tell us what you think of the app
+  - name: Download Hata
+    url: https://www.usehata.com
+    about: The latest release for Mac, free

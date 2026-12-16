@@ -1,0 +1,71 @@
+name: Bug report
+description: Something in Hata does not work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time. Issues are public: please leave out your code, keys and tokens.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: And what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      placeholder: |
+        1. Open a project
+        2. Start a Claude Code session
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Hata version and build
+      description: Settings, at the bottom of the list.
+      placeholder: "0.1.5 (170)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "15.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: mac
+    attributes:
+      label: Mac
+      options:
+        - Apple Silicon
+        - Intel
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where it happens
+      multiple: true
+      options:
+        - Claude Code session
+        - Codex session
+        - Chat
+        - Terminal
+        - Browser
+        - iOS simulator or Android emulator
+        - Files (Excel, Word, PowerPoint, archives)
+        - Remote (phone)
+        - Voice
+        - Setup or update
+        - Something else
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshot, recording or anything else
+      description: Drag files here.
